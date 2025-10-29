@@ -1,0 +1,3 @@
+SUCCESS # hajó létrehozása
+SUCCESS # összes tüzelése
+FAIL # tüzelés, miután üresek a tárak
